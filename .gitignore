@@ -1,0 +1,8 @@
+DATOS/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+spark-warehouse/
+metastore_db/
+.env
