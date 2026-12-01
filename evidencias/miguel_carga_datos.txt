@@ -1,0 +1,54 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/01 16:50:30 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 7:>                                                          (0 + 1) / 1]                                                                                =======================================================
+CARGA DE DATOS - MOVIELENS 100K
+Autor: Miguel Torres Martinez
+=======================================================
+Total de calificaciones: 100000
+Total de peliculas: 1682
+Usuarios distintos: 943
+
+ESQUEMA DE CALIFICACIONES
+root
+ |-- userID: integer (nullable = true)
+ |-- movieID: integer (nullable = true)
+ |-- rating: integer (nullable = true)
+
+
+MUESTRA DE CALIFICACIONES
++------+-------+------+
+|userID|movieID|rating|
++------+-------+------+
+|   196|    242|     3|
+|   186|    302|     3|
+|    22|    377|     1|
+|   244|     51|     2|
+|   166|    346|     1|
+|   298|    474|     4|
+|   115|    265|     2|
+|   253|    465|     5|
+|   305|    451|     3|
+|     6|     86|     3|
++------+-------+------+
+only showing top 10 rows
+
+
+MUESTRA DE PELICULAS
++-------+----------------------------------------------------+
+|movieID|titulo                                              |
++-------+----------------------------------------------------+
+|1      |Toy Story (1995)                                    |
+|2      |GoldenEye (1995)                                    |
+|3      |Four Rooms (1995)                                   |
+|4      |Get Shorty (1995)                                   |
+|5      |Copycat (1995)                                      |
+|6      |Shanghai Triad (Yao a yao yao dao waipo qiao) (1995)|
+|7      |Twelve Monkeys (1995)                               |
+|8      |Babe (1995)                                         |
+|9      |Dead Man Walking (1995)                             |
+|10     |Richard III (1995)                                  |
++-------+----------------------------------------------------+
+only showing top 10 rows
+
+CARGA DE DATOS COMPLETADA
