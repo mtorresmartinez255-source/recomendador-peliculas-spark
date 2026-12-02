@@ -6,3 +6,19 @@ __pycache__/
 spark-warehouse/
 metastore_db/
 .env
+resultados/modelo/
+
+# Archivos de respaldo
+*.bak
+
+# Archivos de entrega generados
+Proyecto1_CineSpark.html
+Proyecto1_CineSpark.pdf
+
+# Credenciales privadas
+.env
+.env.*
+
+# Datos y modelo generado
+DATOS/
+resultados/modelo/
