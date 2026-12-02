@@ -1,0 +1,30 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/01 21:25:33 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 21:25:34 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/12/01 21:25:34 WARN Utils: Service 'SparkUI' could not bind on port 4041. Attempting port 4042.
+26/12/01 21:25:34 WARN Utils: Service 'SparkUI' could not bind on port 4042. Attempting port 4043.
+[Stage 0:>                                                          (0 + 2) / 2]                                                                                ============================================================
+PRUEBA MATEMATICA DEL COSENO
+Autor: Juan Daniel Velazquez Martinez
+============================================================
++------+---------+---------+--------+--------+
+|userID|movieID_A|movieID_B|rating_A|rating_B|
++------+---------+---------+--------+--------+
+|     2|       10|       20|       4|       5|
+|     1|       10|       20|       5|       4|
+|     3|       10|       20|       3|       3|
++------+---------+---------+--------+--------+
+
++---------+---------+----+----+---+----------------+------------------+
+|movieID_A|movieID_B|XX  |YY  |XY |usuarios_comunes|similitud         |
++---------+---------+----+----+---+----------------+------------------+
+|10       |20       |50.0|50.0|49 |3               |0.9799999999999999|
++---------+---------+----+----+---+----------------+------------------+
+
+XX: 50.0
+YY: 50.0
+XY: 49
+Similitud esperada: 0.98
+Similitud obtenida: 0.9799999999999999
+TODAS LAS PRUEBAS SUPERADAS
