@@ -1,0 +1,43 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/01 21:20:57 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/01 21:20:58 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+26/12/01 21:20:58 WARN Utils: Service 'SparkUI' could not bind on port 4041. Attempting port 4042.
+26/12/01 21:20:58 WARN Utils: Service 'SparkUI' could not bind on port 4042. Attempting port 4043.
+[Stage 0:>                                                          (0 + 1) / 1][Stage 2:>                                                          (0 + 1) / 1]                                                                                [Stage 8:>                                                          (0 + 1) / 1]                                                                                [Stage 16:>                                                         (0 + 1) / 1]                                                                                ============================================================
+SELF-JOIN DE PELICULAS
+Autor: Juan Daniel Velazquez Martinez
+============================================================
+Calificaciones originales: 100000
+Total de pares generados: 10050406
+
+MUESTRA DE PARES
++------+---------+---------+--------+--------+
+|userID|movieID_A|movieID_B|rating_A|rating_B|
++------+---------+---------+--------+--------+
+|   115|      265|      310|       2|       3|
+|   115|      265|      466|       2|       5|
+|   115|      265|      431|       2|       4|
+|   115|      265|     1073|       2|       5|
+|   115|      265|      530|       2|       5|
+|   115|      265|      847|       2|       4|
+|   115|      265|      357|       2|       5|
+|   115|      265|      279|       2|       3|
+|   115|      265|      443|       2|       4|
+|   115|      265|      763|       2|       2|
+|   115|      265|      741|       2|       3|
+|   115|      265|      317|       2|       5|
+|   115|      265|      479|       2|       5|
+|   115|      265|      511|       2|       5|
+|   115|      265|      462|       2|       4|
+|   115|      265|      302|       2|       4|
+|   115|      265|      273|       2|       4|
+|   115|      265|      922|       2|       3|
+|   115|      265|      543|       2|       2|
+|   115|      265|      558|       2|       5|
++------+---------+---------+--------+--------+
+only showing top 20 rows
+
+Pares redundantes o invalidos: 0
+Pares esperados matematicamente: 10050406
+SELF-JOIN VALIDADO CORRECTAMENTE
