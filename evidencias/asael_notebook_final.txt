@@ -1,0 +1,6 @@
+[NbConvertApp] Converting notebook Proyecto1_CineSpark.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/02 10:15:20 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 43:>                                                         (0 + 1) / 1]                                                                                [Stage 60:>                                                         (0 + 1) / 1][Stage 63:>                                                         (0 + 2) / 2]                                                                                [Stage 152:>                                                        (0 + 2) / 2]                                                                                [NbConvertApp] Writing 44747 bytes to Proyecto1_CineSpark.ipynb
