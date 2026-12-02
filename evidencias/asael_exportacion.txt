@@ -1,0 +1,7 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/02 08:33:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 9:>                                                          (0 + 1) / 1][Stage 12:>                                                         (0 + 2) / 2][Stage 15:>                                                         (0 + 2) / 2]                                                                                Exportando resultados...
+Pares exportados: 983206
+Peliculas exportadas: 1682
+EXPORTACION COMPLETADA
