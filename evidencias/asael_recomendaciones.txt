@@ -1,0 +1,62 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/02 08:26:04 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 8:>                                                          (0 + 1) / 1]                                                                                =================================================================
+SISTEMA DE RECOMENDACION DE PELICULAS
+Autor: Asael Rodriguez Leon
+=================================================================
+Pares originales: 983206
+Pares con titulos: 983206
+
+TOP 10 GLOBAL SIN FILTRO
++---------+------------------------------------------+---------+-------------------------------+----------------+------------------+
+|movieID_A|pelicula_A                                |movieID_B|pelicula_B                     |usuarios_comunes|similitud         |
++---------+------------------------------------------+---------+-------------------------------+----------------+------------------+
+|570      |Wyatt Earp (1994)                         |1107     |Beyond Rangoon (1995)          |9               |1.0000000000000002|
+|10       |Richard III (1995)                        |493      |Thin Man, The (1934)           |8               |1.0000000000000002|
+|578      |Demolition Man (1993)                     |1249     |For Love or Money (1993)       |8               |1.0000000000000002|
+|649      |Once Upon a Time in America (1984)        |972      |Passion Fish (1992)            |8               |1.0000000000000002|
+|196      |Dead Poets Society (1989)                 |1111     |Double Happiness (1994)        |7               |1.0000000000000002|
+|298      |Face/Off (1997)                           |853      |Braindead (1992)               |7               |1.0000000000000002|
+|11       |Seven (Se7en) (1995)                      |534      |Traveller (1997)               |6               |1.0000000000000002|
+|21       |Muppet Treasure Island (1996)             |829      |Fled (1996)                    |6               |1.0000000000000002|
+|135      |2001: A Space Odyssey (1968)              |894      |Home Alone 3 (1997)            |6               |1.0000000000000002|
+|424      |Children of the Corn: The Gathering (1996)|457      |Free Willy 3: The Rescue (1997)|6               |1.0000000000000002|
++---------+------------------------------------------+---------+-------------------------------+----------------+------------------+
+
+
+TOP 10 GLOBAL CON 50 USUARIOS EN COMUN
++---------+----------------------------+---------+-------------------------------+----------------+------------------+
+|movieID_A|pelicula_A                  |movieID_B|pelicula_B                     |usuarios_comunes|similitud         |
++---------+----------------------------+---------+-------------------------------+----------------+------------------+
+|246      |Chasing Amy (1997)          |268      |Chasing Amy (1997)             |112             |0.9965809484594064|
+|169      |Wrong Trousers, The (1993)  |408      |Close Shave, A (1995)          |76              |0.9930193314504817|
+|483      |Casablanca (1942)           |513      |Third Man, The (1949)          |52              |0.9914873737018578|
+|178      |12 Angry Men (1957)         |603      |Rear Window (1954)             |68              |0.9910548063454702|
+|50       |Star Wars (1977)            |172      |Empire Strikes Back, The (1980)|345             |0.9895522078385338|
+|479      |Vertigo (1958)              |603      |Rear Window (1954)             |124             |0.9894749727265318|
+|315      |Apt Pupil (1998)            |316      |As Good As It Gets (1997)      |87              |0.9887257699638411|
+|427      |To Kill a Mockingbird (1962)|480      |North by Northwest (1959)      |103             |0.9884015376796569|
+|483      |Casablanca (1942)           |484      |Maltese Falcon, The (1941)     |111             |0.9884013076509861|
+|178      |12 Angry Men (1957)         |479      |Vertigo (1958)                 |60              |0.9882775171718546|
++---------+----------------------------+---------+-------------------------------+----------------+------------------+
+
+
+RECOMENDACIONES PARA STAR WARS (1977)
++-------+------------------------------------------------------+----------------+------------------+
+|movieID|pelicula                                              |usuarios_comunes|similitud         |
++-------+------------------------------------------------------+----------------+------------------+
+|172    |Empire Strikes Back, The (1980)                       |345             |0.9895522078385338|
+|181    |Return of the Jedi (1983)                             |480             |0.9857230861253026|
+|174    |Raiders of the Lost Ark (1981)                        |380             |0.981760098872619 |
+|141    |20,000 Leagues Under the Sea (1954)                   |68              |0.9789385605497993|
+|178    |12 Angry Men (1957)                                   |109             |0.9776576120448436|
+|408    |Close Shave, A (1995)                                 |92              |0.9775948291054827|
+|498    |African Queen, The (1951)                             |138             |0.9764692222674887|
+|194    |Sting, The (1973)                                     |204             |0.9751512937740359|
+|169    |Wrong Trousers, The (1993)                            |103             |0.9748681355460885|
+|114    |Wallace & Gromit: The Best of Aardman Animation (1996)|58              |0.9741816128302572|
++-------+------------------------------------------------------+----------------+------------------+
+
+
+RECOMENDADOR VALIDADO CORRECTAMENTE
